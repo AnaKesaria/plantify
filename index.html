@@ -13,12 +13,16 @@
         <div class="container">
             <div class="header-wrapper">
                 <nav>
-                    <ul>
+                    <ul >
                         <li>
                             <a class="nav-link" href="#">shop</a>
                         </li>
                         <li>
-                            <a class="nav-link" href="#">product</a>
+                            <a class="nav-link flex align-center g-5 " href="#">products
+                                <svg xmlns="http://www.w3.org/2000/svg" width="8" height="4" viewBox="0 0 8 4" fill="none">
+                                <path d="M4 4L0 0H8L4 4Z" fill="#EFF7F5"/>
+                                </svg>
+                            </a>
                         </li>
                         <li>
                             <a class="nav-link" href="#">fertilizer</a>
@@ -31,14 +35,14 @@
                 <div class="logo-wrapper">
                     <img src="assets/img/plantify.logo.svg" alt="plantify logo">
                 </div>
-                <div class="cta-wrapper">
-                    <button>
+                <div class="cta-wrapper ">
+                    <button class="pointer btn">
                         <img src="assets/img/icon-search.svg" alt="search icon">
                     </button>
-                    <button>
+                    <button class="pointer btn">
                         <img src="assets/img/icon-profile.svg" alt="profile icon">
                     </button>
-                    <button>
+                    <button class="pointer btn">
                         <img src="assets/img/icon-cart.svg" alt="cart icon">
                     </button>
                 </div>
@@ -50,30 +54,30 @@
                     <p>Our environment, the world in which we live and work, is a mirror of our attitudes and
                         expectations.</p>
                     <div class="welcome-cta-wrapper">
-                        <button>Shop now</button>
-                        <button>Explore plants→</button>
+                        <button class="btn">Shop now</button>
+                         <button class="btn" >Explore plants<span>&rarr;</span></button>
                     </div>
                 </div>
                 <div class="images-wrapper">
                     <div>
                         <div class="relative mb-3">
-                            <button class="positioned-button">new</button>
+                            <button class="positioned-button btn">new</button>
                             <img src="assets/img/new-plant.jpg" alt="plant image from 'new' category">
                         </div>
                         <div class="relative">
-                            <button class="positioned-button">popular</button>
+                            <button class="positioned-button btn">popular</button>
                             <img src="assets/img/popular-plant.jpg" alt="cactus image from 'popular' category">
                         </div>
                     </div>
                     <div>
                         <div class="relative">
-                            <button class="positioned-button">featured</button>
+                            <button class="positioned-button btn">featured</button>
                             <img src="assets/img/featured-plant.jpg" alt="plant image from 'featured' category">
                             <div class="text-content">
                                 <h2>Anthurium Flower</h2>
                                 <p>The flower of human being. It has meaningful of fact that the plant always grow
                                     whatever season and weather...</p>
-                                <a href="#" class="read-more">read more</a>
+                                <a href="#" class="read-more btn">read more</a>
                             </div>
                         </div>
                     </div>
@@ -102,7 +106,7 @@
                             <div class="flex justify-between align-center">
                                 <div class="color-picker">
                                     <span>Pot color</span>
-                                    <div class="flex aligne-center g-5">
+                                    <div class="flex align-center g-5">
                                         <div class="ball black"></div>
                                         <div class="ball pink"></div>
                                         <div class="ball late"></div>
@@ -189,11 +193,11 @@
 </body>
 </html>
     
- 
+ <!-- search section -->
  <section class="search">
             <div class="container">
                 <div class="flex align-center g-15">
-                    <button class="filter border">
+                    <button class="filter border btn">
                         <svg xmlns="http://www.w3.org/2000/svg" width="45" height="45" viewBox="0 0 45 45" fill="none">
                             <line x1="7.51263" y1="12.0438" x2="37.4876" y2="12.0438" stroke="#004F44"
                                 stroke-linecap="round" />
@@ -207,7 +211,7 @@
                         </svg>
                     </button>
                     <input class="border" type="search" name="search" placeholder="Search flowers...">
-                    <button class="search-submmit border">
+                    <button class="search-submmit border btn">
                         <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28" fill="none">
                             <g clip-path="url(#clip0_114_108)">
                                 <path
@@ -227,6 +231,7 @@
                 </div>
             </div>
         </section>
+<!-- new arrivals section -->
         <section class="new-arrivals">
             <div class="container">
                 <div class="title-view-all-wrapper flex justify-between aligne-center">
@@ -280,43 +285,38 @@
 <!-- Plant Stands Section -->
 <section class="plant-stands">
     <div class="container">
-        <div class="plant-stands-header">
-            <h2>Plant stands</h2>
+      <h2 class="title">Plant stands</h2>
+      <div class="plant-stands-grid">
+        <div class="stand-card">
+          <img src="assets/img/white-macrame-hanger.jpg" alt="White Macrame">
         </div>
-        <div class="plant-stands-grid">
-            <div class="stand-card">
-                <img src="assets/img/white-macrame-hanger.jpg" alt="White Macrame Plant Hanger">
-            </div>
-            <div class="stand-card">
-                <img src="assets/img/terracotta-macrame-hanger.jpg" alt="Terracotta Macrame Plant Hanger">
-            </div>
-            <div class="stand-card">
-                <img src="assets/img/hanger-hooks-package.jpg" alt="Hanger Hooks Package">
-            </div>
-            <div class="stand-card">
-                <a href="#" class="more-link ">
-                    more <span class="arrow">→</span>
-                </a>
-            </div>
+        <div class="stand-card">
+          <img src="assets/img/terracotta-macrame-hanger.jpg" alt="Wooden Plant Stand">
         </div>
+        <div class="stand-card with-link">
+          <img src="assets/img/hanger-hooks-package.jpg" alt="Metal Plant Stand">
+          <a href="#" class="more-link">more <span>&rarr;</span></a>
+        </div>
+      </div>
     </div>
-</section>
+  </section>
+
 <!-- penultimate section --> 
 <section class="service ">
     <div class="container relative">
     <img src="assets/img/free-service.jpg" alt="Free shipping service">
     <div class="text-overlay  ">
-        <h3>Free Shipping Services</h3>
+        <h3>free shipping services</h3>
         <h4>*only for the same region</h4>
         <div class="bottom">
-            <div class="phone-number">
+            <div class="phone-number pointer">
             <img src="assets/img/phone.svg" alt="phone icon">
-        <p>+62 1189-2719-00</p>
-        </div>
-        <div class="email-address">
-         <img src="assets/img/email.svg" alt="email icon">
-         <p>  order@platify.co</p>
-        </div>
+            <a href="tel:+621189271900">+62 1189-2719-00</a>
+            </div>
+            <div class="email-address pointer">
+            <img src="assets/img/email.svg" alt="email icon">
+            <a href="mailto:order@platify.co">  order@platify.co</a>
+            </div>
         </div>
     
 </div>
@@ -339,7 +339,7 @@
       <p class="ml-28">T2G 0T2</p>
          <a class="ml-28" href="#"> Open day </a>
          <span></span> : 11am–5:30pm everyday</span> 
-      <button onclick="window.open('https://www.google.com/maps/dir/?api=1&destination=NEMA+San+Francisco,+8+10th+St,+San+Francisco,+CA+94103&hl=en', '_blank')">
+      <button class="btn" onclick="window.open('https://www.google.com/maps/dir/?api=1&destination=NEMA+San+Francisco,+8+10th+St,+San+Francisco,+CA+94103&hl=en', '_blank')">
         <img class="align-center"src="assets/img/directions.svg" alt="Directions icon">
   Get Directions
 </button>
