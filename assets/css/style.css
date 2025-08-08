@@ -145,6 +145,7 @@ input[type="search"]:focus {
 
 
 /* general classes end */
+/* header section */
 header {
      background-color: var(--main-color);
     & .header-wrapper {
@@ -156,22 +157,19 @@ header {
             gap: 40px;
             display: flex;
             align-items: center;
-             cursor: pointer;
-             
-}
-
-} 
         }
         & .cta-wrapper {
             display: flex;
             gap: 20px;
         }
-    
+    }
     & .welcome-wrapper {
         display: flex;
         justify-content: space-between;
+        padding-block: 92px;
 
         & .content-wrapper {
+            max-width: 420px;
             margin-top: 40px;
             color: var(--white-color);
             font-family: "chillax-medium";
@@ -179,18 +177,17 @@ header {
                 font-size: 64px;
                 line-height: 72px;
                 letter-spacing: 1.5px;
-                margin-bottom:32px;
             }
             & p {
                 letter-spacing: .3px;
                 line-height: 28px;
-                margin-bottom:32px;
+                padding-block: 32px;
             }
             & button {
                 padding: 20px 40px;
                 color: var(--white-color);
                 letter-spacing: .2px;
-                cursor:pointer;
+                cursor: pointer;
                 &:first-child {
                     background-color: var(--secondary-color);
                     color: var(--main-color);
@@ -198,10 +195,9 @@ header {
             }
         }
         & .images-wrapper {
+            z-index: 2;
             display: flex;
             gap: 3px;
-            margin-bottom:94px;
-            margin-left: 134px;
             & img {
                 display: block;
             }
@@ -217,9 +213,13 @@ header {
                 height: 318px;
                 padding-inline: 25px;
                 font-family: "steppe-regular";
-                background: #2E403D;
-                background: linear-gradient(180deg, rgba(46, 64, 61, 0) 24%, rgba(35, 74, 69, 1) 93%);
-               
+                background: linear-gradient(
+                to bottom,
+                rgba(46, 64, 61, 0) 0%,
+                rgba(46, 64, 61, 0) 32%,
+                #234A45 93%,
+                #234A45 100%
+                );
                 & h2 {
                     font-size: 28px;
                     color: var(--white-color);
@@ -238,15 +238,30 @@ header {
                     text-transform: uppercase;
                     letter-spacing: 3px;
                     margin-bottom: 25px;
-                    cursor:pointer;
                 }
             }
         }
     }
+    & .dot-grid {
+        position: absolute;
+        left: 50%;
+        bottom: 62px;
+        z-index: 1;
+        transform: translateX(-50%);
+        width: 115px;
+        height: 115px;
+        display: grid;
+        grid-template-columns: repeat(8, 1fr);
+        gap: 12px;
+        & .dot {
+            width: 4px;
+            height: 4px;
+            background-color: #C4C4C4;
+        }
+    }
+}
 
-
-
-
+/* featured section */
 
 .title-view-all-wrapper {
     margin-bottom: 48px;
@@ -451,8 +466,6 @@ header {
     display: flex;
     justify-content: space-between;
     gap: 20px;
-    align-items: flex-start;
-    flex-wrap: wrap;
 
     & .stand-card {
       flex: 1;
